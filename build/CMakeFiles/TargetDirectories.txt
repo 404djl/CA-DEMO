@@ -1,0 +1,3 @@
+/home/dnj4wx/ta_loader/build/CMakeFiles/ta_loader.dir
+/home/dnj4wx/ta_loader/build/CMakeFiles/edit_cache.dir
+/home/dnj4wx/ta_loader/build/CMakeFiles/rebuild_cache.dir
